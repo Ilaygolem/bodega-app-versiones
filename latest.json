@@ -1,0 +1,19 @@
+{
+  "version": "0.21.0",
+  "notes": "Pedidos por canal, comparar meses: botón \"Comparar meses\" con un desplegable visual para elegir meses sueltos; vista Por mes con cada mes dividido por canal, desplegable por canal y canal \"seguido\" en todos los meses; los meses incompletos se ven rayados y no entran a promedios ni variaciones",
+  "pub_date": "2026-12-12T01:13:45.453Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbHNlQ0M1cTFuWHV5ZmI5eWt1SDhEQVZJWDFKSjQwWUQ4dndhK0l6ZmJraHRueEtxdkRNTDVJVE5sSVNwTGlBZWFVTnloQzhDL1JMOEt5KzR3OHBSSmpFVFgvMklFQXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4MDE4CWZpbGU6Qm9kZWdhIExvZ18wLjIxLjBfeDY0LXNldHVwLmV4ZQp6QkVOVnZzVGJoWWNNTzdJUUJVV1ByOWlXY1VFUUdGcjNuRW1LaVRKKzVNVkRNaVZsUnFDMlBPbFg0V05LK3JPWFA5S1EvODl5WWcwRlRIaU54OXFEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Ilaygolem/bodega-app-versiones/main/Bodega.Log_0.21.0_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbHNlQ0M1cTFuWHB4VkpOQjQvYzNvWkIzTERsODdwYnA3WFY0N3Q0c0ZMZzVXK3NzTXQzazJsbnZ0TSt2S2RSVVZxYStzNjlRRG5sTHBwS0hrZ1NWK1MvSlEvdDNpNFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4MDE4CWZpbGU6Qm9kZWdhIExvZ18wLjIxLjBfeDY0X2VuLVVTLm1zaQpRTUFacmFuUjI3QUR6cmp2YlB2Y2ZPVGZZWjBqRjBwNzRPbXZUWDFIVjl6TmtDK0JkTXhsam5zdy8zaisrYUwrMkZZblVUODlTZzJPbWhmVjV0aTREZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Ilaygolem/bodega-app-versiones/main/Bodega.Log_0.21.0_x64_en-US.msi"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbHNlQ0M1cTFuWHV5ZmI5eWt1SDhEQVZJWDFKSjQwWUQ4dndhK0l6ZmJraHRueEtxdkRNTDVJVE5sSVNwTGlBZWFVTnloQzhDL1JMOEt5KzR3OHBSSmpFVFgvMklFQXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4MDE4CWZpbGU6Qm9kZWdhIExvZ18wLjIxLjBfeDY0LXNldHVwLmV4ZQp6QkVOVnZzVGJoWWNNTzdJUUJVV1ByOWlXY1VFUUdGcjNuRW1LaVRKKzVNVkRNaVZsUnFDMlBPbFg0V05LK3JPWFA5S1EvODl5WWcwRlRIaU54OXFEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Ilaygolem/bodega-app-versiones/main/Bodega.Log_0.21.0_x64-setup.exe"
+    }
+  }
+}
