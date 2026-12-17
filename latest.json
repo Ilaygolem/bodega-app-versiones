@@ -1,0 +1,19 @@
+{
+  "version": "0.21.2",
+  "notes": "Horas pico sin la medianoche falsa: los pedidos que el WMS entrega sin hora (guardados a las 00:00:00) ya no se dibujan a medianoche; el mapa muestra solo los que traen hora y avisa cuántos quedaron fuera (traeHora y heatmapMatrix en lib/stats.ts, check:reglas)",
+  "pub_date": "2026-12-17T00:10:37.006Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbHNlQ0M1cTFuWHBSNkRidWtjN0FZTFVHaUdQR29Sdmg3L3VwK1A1dVljK3ZnMllicWh5YUozMFpSSGhOVnZ2Zkt5TkFDbHdWb1RGeUJaWGMvVWhlSmg0S2F6Y2huVkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2MjI4CWZpbGU6Qm9kZWdhIExvZ18wLjIxLjJfeDY0LXNldHVwLmV4ZQo0UzM3bUN2WjhlTVhLRFZGb252aFVtakJBZmVjbU10bXRmNmV1MUo2REhyeDJCWTlmMUt0ai9ZSURiamJxNXFqVkRyQmowWXFYTmltbmpiSEs3LzBBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Ilaygolem/bodega-app-versiones/main/Bodega.Log_0.21.2_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbHNlQ0M1cTFuWG5nZmUyVStqZnZQS0hTQ1pRTFJpemhqVitvcmlPUFNBK0RucVlNcnhvbGpBTWtsTForVnVoNzJua1VuaW8rNjdzaGZDNUdNZDEwcENVSk9MOVJEOVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2MjI4CWZpbGU6Qm9kZWdhIExvZ18wLjIxLjJfeDY0X2VuLVVTLm1zaQovcW1ORzR4ekNpWVg1b2haeFBSZGN3T1Vnc0V2Q3JUdHBwbElpbWxTdEc4S09jNVFVQzR4cnpGYTdVWENOWkRpQVZYVEdUVUg5Mmx5STBCbFJoSWJEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Ilaygolem/bodega-app-versiones/main/Bodega.Log_0.21.2_x64_en-US.msi"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbHNlQ0M1cTFuWHBSNkRidWtjN0FZTFVHaUdQR29Sdmg3L3VwK1A1dVljK3ZnMllicWh5YUozMFpSSGhOVnZ2Zkt5TkFDbHdWb1RGeUJaWGMvVWhlSmg0S2F6Y2huVkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2MjI4CWZpbGU6Qm9kZWdhIExvZ18wLjIxLjJfeDY0LXNldHVwLmV4ZQo0UzM3bUN2WjhlTVhLRFZGb252aFVtakJBZmVjbU10bXRmNmV1MUo2REhyeDJCWTlmMUt0ai9ZSURiamJxNXFqVkRyQmowWXFYTmltbmpiSEs3LzBBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Ilaygolem/bodega-app-versiones/main/Bodega.Log_0.21.2_x64-setup.exe"
+    }
+  }
+}
